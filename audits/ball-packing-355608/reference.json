@@ -1,0 +1,109 @@
+{
+  "archive": "9819640dfeb61e7c41ae9950acffbe830bf34982c429e8d3aea4ea571fa10192",
+  "levels": [
+    {
+      "k": 0,
+      "n": 1063,
+      "contacts": 6663,
+      "coordinates": "5c11463503a4b51085ddd163353ec88235e3b6dee7dc1d495b951d58bb188d13",
+      "edges": "83ce03440a0ff78d0645e211b3a8576bd9d4332fce2c5307a06c8ee59982d147"
+    },
+    {
+      "k": 1,
+      "n": 8373,
+      "contacts": 52773,
+      "coordinates": "66dc35ab176d170e921ccf2ff41483c6ed1357e709cbcbab70f449a0b7baf3be",
+      "edges": "8e9b9d07a5fa130b7fa0fe2ae659ebe006afee8c913fa619d17bfae8b3440474"
+    },
+    {
+      "k": 2,
+      "n": 51173,
+      "contacts": 322773,
+      "coordinates": "2c0fbb73622a2f5319fce0c6f9903385ef008e51b163e0b3b2e95e2e1add0e29",
+      "edges": "e71ecae8e9d285d1edce0ec958d42b1b98ee721adea3f23be7abc0f132c54f5c"
+    },
+    {
+      "k": 3,
+      "n": 300663,
+      "contacts": 1896663,
+      "coordinates": "c6d5f14c0ddcbb9d9e25707db7eb81ea98e355c47ff74e5730188b84ee80944e",
+      "edges": "90eee069719632c6e96babb4fc1df38203dec4918837f4d0de2d7a8b7642b4c1"
+    },
+    {
+      "k": 4,
+      "n": 1754803,
+      "contacts": 11070003,
+      "coordinates": "f89b680861754b81e48dbf9fba41f5326ba39b1eea49a9e17a111fb15bd72050",
+      "edges": "3f4bc1cba9fb285f258cfaf16bbc2a80a8f0be76922d0c6ae4575ff96505f6c1"
+    },
+    {
+      "k": 5,
+      "n": 10230153,
+      "contacts": 64536153,
+      "coordinates": "3b088fde5f705a643f4ea38cfdc426ccd5f7385a96a83e3bc887a94595740e0d",
+      "edges": "5ad36cc26d1797347766f3a91f08ec25b1246c7278a58919024caf661c388693"
+    }
+  ],
+  "data": {
+    "Cplus-73571.txt": {
+      "n": 73571,
+      "contacts": 463971,
+      "coordinates": "ba0e6bd8d5c412018e1ebfeec51a27e883a0391c3691ae05b6a39add1e8146af",
+      "edges": "d316f2595c6292c13353a396a34bc06ba07dff949818ab0f02659d9599e9c0d5"
+    },
+    "P2-51173.txt": {
+      "n": 51173,
+      "contacts": 322773,
+      "coordinates": "ed3cf5864ab9f78e6b8ff81a50b3c73521cb2019e4d256b5f2d58d19be0667ff",
+      "edges": "ccf165093556d7448544357b0edcb59bc25b3159e0aac6ea959cea3d50e2c3d6"
+    },
+    "P3-300663.txt": {
+      "n": 300663,
+      "contacts": 1896663,
+      "coordinates": "5562a8c0106505103fed5cc2a98a4f1ada5feab64fd62fa7209642bc4db901fa",
+      "edges": "ab00f5460cd64e0e750a849ebcc1e2186fd52b197e8dcff6efef99f44a995846"
+    },
+    "Q-25599.txt": {
+      "n": 25599,
+      "contacts": 161439,
+      "coordinates": "664fea999477014d4a970f3cd88b9e9285597a1e24995e7974235cc2de5f8b1f",
+      "edges": "39a364818dad930a480a5997cb3a5c739e9c246174c5d684ae07e5a6178ab0b6"
+    },
+    "Qprime-26224.txt": {
+      "n": 26224,
+      "contacts": 165384,
+      "coordinates": "d8d6de1ca509035c5ef79bd0f710a2836393c018e8e7eec6a8f3eb8740b4ec18",
+      "edges": "1dd6d463566d0b1934ff4f5313c8bcd175f95be318609de999e3644ba758db1a"
+    },
+    "corona-72840.txt": {
+      "n": 72840,
+      "contacts": 459360,
+      "coordinates": "001dbcc7f6fe01a5d6b5238430a08916e7e34cfc77697d86f0b498cb7c687340",
+      "edges": "a76de22585e9406dbad204a4df52e6694d91629d4dc5b29b96e231fb5f633577"
+    },
+    "small/P1-8373.txt": {
+      "n": 8373,
+      "contacts": 52773,
+      "coordinates": "381f15ab65e4e1f4e1a6a6b7ff35acbc1856c3760bf22172a3efe5fe5c550787",
+      "edges": "c996b7237ed34e6b8dc0749d25fc889e26879b1923e61c9fb6f83a8395c6735b"
+    },
+    "small/cell600.txt": {
+      "n": 120,
+      "contacts": 720,
+      "coordinates": "50a718f62d907e470c026736b30a205d538bb45661bd02d40f10c78853f54a73",
+      "edges": "430026abdd06b186226f12285a965892be8074fdff3d5193477b9dc1ba36c305"
+    },
+    "small/chain2.txt": {
+      "n": 226,
+      "contacts": 1386,
+      "coordinates": "c66416db80dcd1e99280a31f5dfcb4030db697a33f277fa1f6dbe55b09bab010",
+      "edges": "d7ec5ad959855486f21e905676260016313b84d498f7e95fc219d8af4a642430"
+    },
+    "small/ring10.txt": {
+      "n": 1063,
+      "contacts": 6663,
+      "coordinates": "1d3313a71e02f626ddc4f10af9cac8c523e0274f75348069190bda38f2c12f3c",
+      "edges": "0541dc8df6f544effa938a437b9c02a779c7799394793b44a5b65dddd74877b6"
+    }
+  }
+}
